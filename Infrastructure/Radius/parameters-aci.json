@@ -1,0 +1,24 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+      "storageAccountName": {
+        "value": "daprpicturesto001"
+      },
+      "serviceBusNamespaceName": {
+        "value": "dapr-picture-sb-001"
+      },
+      "cognitiveServiceAccountName": {
+        "value": "dapr-picture-csa-001"
+      },
+      "keyVaultName": {
+        "value": "dapr-picture-kv-001"
+      },
+      "aciResourceGroup": {
+        "value": "/subscriptions/<your-subscription-id>/resourceGroups/<your-aci-resource-group>"
+      },
+      "managedIdentityId": {
+        "value": "/subscriptions/<your-subscription-id>/resourceGroups/<your-resource-group>/providers/Microsoft.ManagedIdentity/userAssignedIdentities/<your-managed-identity>"
+      }
+    }
+  }
