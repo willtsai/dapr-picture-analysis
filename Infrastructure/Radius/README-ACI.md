@@ -64,7 +64,7 @@ az role assignment create \
 # ACI Contributor role for the ACI resource group
 az role assignment create \
   --assignee $PRINCIPAL_ID \
-  --role "Azure Container Instance Contributor" \
+  --role "Contributor" \
   --scope "/subscriptions/$SUBSCRIPTION_ID/resourceGroups/dapr-picture-aci-rg"
 
 # Key Vault access (will be configured in the bicep template)

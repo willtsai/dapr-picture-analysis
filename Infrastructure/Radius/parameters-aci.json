@@ -15,10 +15,10 @@
         "value": "dapr-picture-kv-001"
       },
       "aciResourceGroup": {
-        "value": "/subscriptions/<your-subscription-id>/resourceGroups/<your-aci-resource-group>"
+        "value": "/subscriptions/<REDACTED>/resourceGroups/witsai-zeiss-dapr-picture-aci-rg"
       },
       "managedIdentityId": {
-        "value": "/subscriptions/<your-subscription-id>/resourceGroups/<your-resource-group>/providers/Microsoft.ManagedIdentity/userAssignedIdentities/<your-managed-identity>"
+        "value": "/subscriptions/<REDACTED>/resourceGroups/witsai-zeiss-dapr-picture-rg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/dapr-picture-identity"
       }
     }
   }
